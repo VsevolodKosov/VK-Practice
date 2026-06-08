@@ -1,0 +1,24 @@
+{
+  "scanner": {
+    "ports": "1-65535",
+    "rate": "5000"
+  },
+  "scan_ranges": [
+    "192.168.1.0/24",
+    "10.0.0.0/8"
+  ],
+  "email": {
+    "enabled": true,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "from": "your_email@gmail.com",
+    "to": "your_email@gmail.com",
+    "username": "your_email@gmail.com",
+    "password": "your_app_password"
+  },
+  "telegram": {
+    "enabled": false,
+    "bot_token": "YOUR_BOT_TOKEN",
+    "chat_id": "YOUR_CHAT_ID"
+  }
+}

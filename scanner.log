@@ -1,0 +1,1 @@
+2026-05-03 17:28:53,176 - ERROR - Ошибка при отправке Email: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 38308e7fff4ca-39361300c72sm20512181fa.27 - gsmtp')
